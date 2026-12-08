@@ -1,0 +1,6 @@
+{
+  "name": "NewPart API",
+  "description": "Production-ready Student Management REST API and University ERP Platform built with Node.js, Express, MySQL, JWT, and Swagger UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
